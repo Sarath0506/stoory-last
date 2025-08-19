@@ -1,0 +1,18 @@
+# Copy this file to .env and fill in your Supabase credentials
+
+# Supabase Configuration
+REACT_APP_SUPABASE_URL=https://anwldypdizpncotvcwtq.supabase.co
+REACT_APP_SUPABASE_ANON_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImFud2xkeXBkaXpwbmNvdHZjd3RxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTUwNjk0NDYsImV4cCI6MjA3MDY0NTQ0Nn0.hf-003Xso4nTkpevWc_V09AQAVmGG2UshUh7sfKjjzk
+
+# Instructions:
+# 1. Go to https://supabase.com
+# 2. Create a new project or select existing one
+# 3. Go to Settings > API
+# 4. Copy Project URL and anon/public key
+# 5. Paste them above
+# 6. Rename this file to .env
+# 7. Restart your React app
+
+
+
+
